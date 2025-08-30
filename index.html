@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Formulario Académico</title><link rel="stylesheet" href="styles.css">
+</head>
+<body><div class="container">
+    <h1>Registro Académico</h1>
+    <form id="academicForm" novalidate>
+
+<!-- Datos Personales -->
+<fieldset>
+        <legend>Datos Personales</legend>
+        <label>Nombre Completo:</label>
+        <input type="text" id="nombre" name="nombre" required>
+        <span class="error"></span>
+
+        <label>Documento de Identidad:</label>
+        <input type="text" id="documento" name="documento" required pattern="^[0-9]{6,12}$">
+        <span class="error"></span>
+
+        <label>Fecha de Nacimiento:</label>
+        <input type="date" id="nacimiento" name="nacimiento" required>
+        <span class="error"></span>
+
+        <label>Género:</label>
+        <select id="genero" name="genero" required>
+    <option value="">Seleccione...</option>
+    <option value="M">Masculino</option>
+    <option value="F">Femenino</option>
+    <option value="O">Otro</option>
+        </select>
+        <span class="error"></span>
+    </fieldset>
+
+    <!-- Contacto -->
+    <fieldset>
+        <legend>Contacto</legend>
+        <label>Correo Electrónico:</label>
+        <input type="email" id="email" name="email" required>
+        <span class="error"></span>
+
+        <label>Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono" required pattern="^[0-9]{10}$">
+        <span class="error"></span>
+
+        <label>Dirección:</label>
+        <input type="text" id="direccion" name="direccion" required>
+        <span class="error"></span>
+    </fieldset>
+
+    <!-- Académico -->
+    <fieldset>
+        <legend>Información Académica</legend>
+        <label>Nivel Educativo:</label>
+        <select id="nivel" name="nivel" required>
+        <option value="">Seleccione...</option>
+        <option>Secundaria</option>
+        <option>Técnico</option>
+        <option>Tecnólogo</option>
+        <option>Universitario</option>
+        <option>Postgrado</option>
+        </select>
+        <span class="error"></span>
+
+        <label>Programa o Curso:</label>
+        <input type="text" id="programa" name="programa" required>
+        <span class="error"></span>
+
+        <label>Institución de Procedencia:</label>
+        <input type="text" id="institucion" name="institucion" required>
+        <span class="error"></span>
+    </fieldset>
+
+    <!-- Salud -->
+    <fieldset>
+        <legend>Salud</legend>
+        <label>EPS:</label>
+        <input type="text" id="eps" name="eps" required>
+        <span class="error"></span>
+
+        <label>¿Alguna discapacidad?</label>
+        <select id="discapacidad" name="discapacidad" required>
+        <option value="">Seleccione...</option>
+        <option value="no">No</option>
+        <option value="si">Sí</option>
+        </select>
+        <span class="error"></span>
+    </fieldset>
+
+    <!-- Botones -->
+    <div class="buttons">
+        <button type="submit">Enviar</button>
+        <button type="reset">Reiniciar</button>
+    </div>
+
+    </form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
